@@ -1,22 +1,11 @@
 # Listening to music
 
-The listen path. It lists tracks, opens one by its slug, and keeps a playing flag.
+Tracks have a slug. You open one, set playing, then stop. That's the whole player here.
 
-Part of [Little Works](https://little-works.com). This repository is a small sample of that product. It is not the production service.
+[Little Works](https://little-works.com).
 
-## Run the sample
+Node 22+, `npm run demo`.
 
-Node.js 22 or newer. From this directory:
+It lists Porch song and Quiet hour, opens Porch song, prints playing true, then the same track stopped, then `missing` for a slug that isn't in the list.
 
-```
-npm run demo
-```
-
-No install. The demo uses two made-up track titles.
-
-You should see both titles, Porch song opened, playing true, then playing false, then `missing` for an unknown slug.
-
-## Files
-
-- `src/player.ts` — list, open, play, and stop.
-- `src/demo.ts` — runs that pass.
+`src/player.ts` is list, open, play, and stop. `src/demo.ts` walks through that.
